@@ -1,0 +1,252 @@
+{
+  "heading": "GSG4Math_Addition Without Carry Over",
+  "topics": [
+    {
+      "heading": "Addition Without Carry Over",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": ["What is 4000 more than 3756?"],
+    "options": [
+      { "text": "7756" },
+      { "text": "4756" },
+      { "text": "8756" },
+      { "text": "6756" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "Lucas writes the number 54782. He adds the face value of 7 to the place value of 2.<br> What number does he get?"
+    ],
+    "options": [
+      { "text": "702" },
+      { "text": "7002" },
+      { "text": "72" },
+      { "text": "9" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "Sofia writes the number 91463. She adds the place value of 9 to the face value of 6.<br> What is the result?"
+    ],
+    "options": [
+      { "text": "90006" },
+      { "text": "9006" },
+      { "text": "9600" },
+      { "text": "96" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "Daniel writes the number 47829. He adds the place value of 8 to the face value of 9.<br> What number does he get?"
+    ],
+    "options": [
+      { "text": "17" },
+      { "text": "89" },
+      { "text": "809" },
+      { "text": "8009" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "Sophie says that the missing numbers are 4, 40, 400, 4000.<br> Is her statement true or false?"
+    ],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/1.png"
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "Leo says that the missing numbers are 6, 60, 600, 6000.<br> Is his statement true or false?"
+    ],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/2.png"
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "Sophie says the missing numbers are 4, 40, 400, and 4000.<br> Leo says the missing numbers are 5, 50, 500, and 5000. <br>Who is right?"
+    ],
+    "options": [
+      { "text": "Sophie is right" },
+      { "text": "Leo is right" },
+      { "text": "Both are right" },
+      { "text": "Neither is right" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/3.png"
+  },
+  {
+    "questionNo": 8,
+    "question": ["What rule is being used?"],
+    "options": [
+      { "text": "Add 4" },
+      { "text": "Add 5" },
+      { "text": "Add 10" },
+      { "text": "Add 15" }
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/4.png"
+  },
+  {
+    "questionNo": 9,
+    "question": ["Which rule is being used?"],
+    "options": [
+      { "text": "Add 3" },
+      { "text": "Add 4" },
+      { "text": "Add 6" },
+      { "text": "Add 9" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/5.png"
+  },
+  {
+    "questionNo": 10,
+    "question": ["What number will fit in the empty boxes?"],
+    "type": "table",
+    "input": ["Add 25","Input","Output","_____", "55", "25", "50","40","_____"],
+    "answer": ["30","65"]
+  },
+  {
+    "questionNo": 11,
+    "question": ["What number will fit in the empty boxes?"],
+    "type": "table",
+    "input": ["Add 15","Input","Output","45", "60", "70", "_____","60","_____"],
+    "answer": ["85","75"]
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "Catherine claims the value of P and Q are 3 and 4, whereas Henry claims the value of P and Q are 3 and 5.<br> Who is right?"
+    ],
+    "options": [
+      { "text": "Catherine" },
+      { "text": "Henry" },
+      { "text": "Both are correct" },
+      { "text": "Neither is correct" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/8.png"
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "Ginny claims the value of P and Q are 5 and 2, whereas Liam claims the value of P and Q are 2 and 6.<br> Who is right?"
+    ],
+    "options": [
+      { "text": "Ginny" },
+      { "text": "Liam" },
+      { "text": "Both are correct" },
+      { "text": "Neither is correct" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/9.png"
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "Mira adds 86,316 and 2,451.<br> She says the total is 88,767.<br> Is Mira’s statement true or false?"
+    ],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 15,
+    "question": ["Zayn says the value of P is 6.<br> Is his statement true or false?"],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/11.png"
+  },
+  {
+    "questionNo": 16,
+    "question": [
+      "A number has: 3 thousands, 7 hundreds, 4 tens, and 6 ones.<br> Which of the following is exactly 200 more than this number?"
+    ],
+    "options": [
+      { "text": "3546" },
+      { "text": "3746" },
+      { "text": "3946" },
+      { "text": "5946" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 17,
+    "question": [
+      "A number becomes 5832 after adding 400 to it.<br> What was the number before?"
+    ],
+    "options": [
+      { "text": "5432" },
+      { "text": "5532" },
+      { "text": "5632" },
+      { "text": "5932" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 18,
+    "question": [
+      "A number becomes 8468 after adding 400 to it.<br> What was the number before?"
+    ],
+    "options": [
+      { "text": "8868" },
+      { "text": "8868" },
+      { "text": "9068" },
+      { "text": "8068" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 19,
+    "question": [
+      "What number do you get when you add:<br> 2 thousands, 8 hundreds, 14 tens, and 7 ones?"
+    ],
+    "options": [
+      { "text": "2947" },
+      { "text": "3047" },
+      { "text": "2987" },
+      { "text": "3147" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 20,
+    "question": [
+      "What number do you get when you add:<br> 5 thousands, 3 hundreds, 18 tens, and 4 ones?"
+    ],
+    "options": [
+      { "text": "5684" },
+      { "text": "5484" },
+      { "text": "5504" },
+      { "text": "6084" }
+    ],
+    "answer": 1
+  }
+]
+
+
+    }
+  ]
+}
